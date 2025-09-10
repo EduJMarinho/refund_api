@@ -5,8 +5,6 @@ import { errorHandling } from "./middlewares/error-handlings";
 import { routes } from "./routes";
 import uploadConfig from "./configs/upload";
 
-
-
 const app = express();
 
 app.use(express.json());
