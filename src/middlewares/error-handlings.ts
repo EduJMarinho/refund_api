@@ -22,4 +22,4 @@ export const errorHandling: ErrorRequestHandler = (
     }
     response.status(500).json({ message: error.message })
     return
-}
+};

@@ -29,4 +29,4 @@ export default {
     MAX_FILE_SIZE,
     MAX_SIZE,
     ACCEPTED_IMAGE_TYPES,
-}
+};

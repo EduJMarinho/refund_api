@@ -48,7 +48,7 @@ class UsersControler {
 
         response.status(201).json();
     }
-}
+};
 
 
 export { UsersControler };

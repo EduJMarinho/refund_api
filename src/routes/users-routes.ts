@@ -7,5 +7,5 @@ const usersControler = new UsersControler();
 
 usersRoutes.post("/", usersControler.create);
 
-export { usersRoutes }
+export { usersRoutes };
 

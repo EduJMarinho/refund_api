@@ -43,7 +43,7 @@ class UploadsController {
             throw error
         }
     }
-}
+};
 
 
 export { UploadsController }

@@ -32,6 +32,6 @@ function ensureAuthenticated(request: Request, response: Response, next: NextFun
     } catch (error) {
         throw new AppError(" Token JWT inválido", 401)
     }
-}
+};
 
-export { ensureAuthenticated }
+export { ensureAuthenticated };
